@@ -28,7 +28,7 @@ createGrid(total);
 output.addEventListener("click", e => {
     if (!e.target.classList.contains("cell")) return;
     const i = e.target.textContent - 1;
-    const colourSource = i>grid.columns ? i-grid.columns : i+total-grid.columns;
+    const colourSource = i>=grid.columns ? i-grid.columns : i+total-grid.columns;
     document.body.style.backgroundColor = output.children[colourSource].style.backgroundColor;
 });
 
