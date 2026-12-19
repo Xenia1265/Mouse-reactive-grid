@@ -13,7 +13,6 @@ function createGrid(total) {
     const fragment = document.createDocumentFragment();
     for (let i=0; i<total; i++) {
         const cell = document.createElement("div");
-        output.append(cell);
         cell.textContent = `${i+1}`;
         cell.classList.add("cell");
         setRandomColour(cell);
